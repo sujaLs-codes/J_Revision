@@ -13,5 +13,9 @@ public class Sort_A_String {
         System.out.println("Sorted Sports: " + Arrays.toString(colors));
 
         System.out.println("\n");
+
+        int[] arr = {5, 6, 2, 9, 45, 67, 3, 1, 7, 23};
+        Arrays.sort(arr);
+        System.out.printf("Modified arr[] : %s", Arrays.toString(arr));
     }
 }
