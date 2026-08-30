@@ -1,0 +1,17 @@
+Class :- A class is a blueprint for creating objects.
+        It defines the structure (fields) and behavior (methods) of objects.
+
+
+Object :- An object is a real-world entity.
+          An object is a runtime entity.
+          The object is an entity that has state and behavior.
+          The object is an instance of a class.
+
+
+(new) keyword in Java :- The new keyword is used to allocate memory at runtime.
+                         All objects get memory in the Heap memory area.
+
+
+Encapsulation :- It is the practice of bundling data (fields) and methods (functions) that operate on the data into
+                 a single unit (class). it also involves restricting direct access to some components using access
+                 modifiers (e.g., private, protected.

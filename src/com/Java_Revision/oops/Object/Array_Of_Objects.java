@@ -9,8 +9,8 @@ public class Array_Of_Objects {
         books[2] = new Book(103, "Operating System");
 
         System.out.println("Book details:");
-        for (int i = 0; i < books.length; i++) {
-            books[i].display();
+        for (Book book : books) {
+            book.display();
         }
     }
 }
